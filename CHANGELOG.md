@@ -2,6 +2,7 @@
 
 ## 1.3.0
   * Add optional OAuth token rotation: refresh the access token on expiry or HTTP 400 and persist the rotated refresh token to the config file. [SAC-32866](https://qlik-dev.atlassian.net/browse/SAC-32866)
+  * Upgrade CircleCI config to version 2.1.
 
 ## 1.2.1
   * Log TikTok API request_id on error responses [#38](https://github.com/singer-io/tap-tiktok-ads/pull/38)
