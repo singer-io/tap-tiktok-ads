@@ -35,6 +35,7 @@ The tap requires some fields to be completed in a config file in order to work. 
 - accounts: A string containing comma-separated values of account ids.
 - request_timeout: The time for which request should wait to get response. It is an optional parameter and default value as 300 seconds.
 - sandbox (string, optional): Whether to communication with tiktok-ads's sandbox or business account for this application. If you're not sure leave out. Defaults to false.
+- refresh_token, app_id, secret (string, optional): Enable token rotation. When all three are set, the tap refreshes the access token before it expires and when the API returns HTTP 400, then saves the new `access_token`, `refresh_token`, `access_token_expires_at` and `refresh_token_expires_at` back to the config file. TikTok invalidates the previous refresh token on every refresh, so the config file must be writable. If omitted, the static `access_token` is used as before.
 
 ```json
 {
