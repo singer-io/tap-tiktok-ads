@@ -33,7 +33,8 @@ def main():
                       advertiser_id=args.config['accounts'],
                       sandbox=args.config.get('sandbox', "false"),
                       request_timeout=args.config.get('request_timeout'),
-                      config=args.config) as tik_tok_client:
+                      config=args.config,
+                      config_path=getattr(args, 'config_path', None)) as tik_tok_client:
 
         # If discover flag was passed, run discovery mode and dump output to stdout
         if args.discover:
